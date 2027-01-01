@@ -1,0 +1,19 @@
+{
+  "status": "approved",
+  "genre": "AI and tech",
+  "title": "How much profit does TCS make from AI?",
+  "body": "TCS reported an annualised AI revenue figure of $3.1 billion. Its accounts leave the AI profit question open.",
+  "source": "tcsai",
+  "note": "Management reported the $3.1 billion annualised figure on 8 October 2026. It is quoted directly. The quarterly consolidated statement reports company-wide costs and gives no separate AI profit figure.",
+  "what": [
+    "A company can bill a client for building and maintaining an AI system. On its October call, TCS described how fast that line of business was running. It gave a revenue figure expressed at an annual pace."
+  ],
+  "why": "If your agency automates support for a client, the contract fee is revenue. Model usage, integration, staff who check responses and support after launch all take money out of it.",
+  "idea": "An annualised figure expresses a shorter period at a yearly pace. It can help compare the size of a business line. It cannot tell you how much profit that work generated or guarantee future invoices.",
+  "unknown": "The company-wide margin combines different services. Applying it to AI revenue would assume that AI work has the same costs as the rest of TCS. The filing does not establish that.",
+  "try": "For your own business, start with a smaller question. After reviewing the output and paying for the tool, how much working time is worth keeping?",
+  "art": "chip",
+  "extra": [
+    "tcs"
+  ]
+}

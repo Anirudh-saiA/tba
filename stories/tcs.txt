@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Markets",
+  "title": "Where did each ₹100 of TCS sales go?",
+  "source": "tcs",
+  "body": "For each ₹100 of sales, TCS kept ₹23.98 in operating profit in the September quarter. Tax and non-operating items come later.",
+  "note": "Quarter ended 30 September 2026, consolidated accounts in ₹ crore. Revenue 73,188 less 44,470 in cost of revenue and 11,165 in selling and administration gives 17,553. Then 17,553 ÷ 73,188 × 100 ≈ ₹23.98.",
+  "art": "bank",
+  "what": [
+    "TCS earned ₹73,188 crore in its September quarter. Delivering the work absorbed ₹44,470 crore. Selling and administration took another ₹11,165 crore. That left ₹17,553 crore from operations."
+  ],
+  "why": "If you run an agency, a large contract can look attractive until you count the hours needed to deliver it. Subtracting delivery costs first tells you what remains to pay for sales staff and the office.",
+  "idea": "Operating margin puts that remainder on a common scale. Net profit also takes account of items such as interest and taxes. The company report card below uses the net profit attributable to shareholders.",
+  "unknown": "These accounts combine many contracts. We cannot tell which individual customer or service was most profitable.",
+  "try": "Choose TCS and compare the result after tax with the operating figure above.",
+  "extra": []
+}

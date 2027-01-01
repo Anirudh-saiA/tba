@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Run a business",
+  "title": "A lower tariff can depend on where parts came from",
+  "source": "fta",
+  "body": "A new guide on trade agreements explains how to check a product’s origin. A manufacturer can use it to check eligibility before quoting a customer.",
+  "note": "The launch notice describes how the manual covers tariffs, origin and sourcing. Product rules depend on the specific trade agreement.",
+  "art": "shop",
+  "what": [
+    "The Commerce Ministry announced a practical manual on using trade agreements. One subject is how to establish where a product originates when a business buys components from several countries."
+  ],
+  "why": "Suppose you make bags from imported fabric. Check the product classification and origin rule for the destination before quoting a preferential duty. Ask your supplier for the records the claim requires.",
+  "idea": "An origin rule describes what makes a product eligible for a trade preference. The place from which you send the parcel may differ from where it qualifies as originating.",
+  "unknown": "The launch notice cannot determine the duty on your own shipment. The answer depends on the product, agreement and documentation.",
+  "try": "If you bear the duty, include it in unit cost. Compare the sales target under each confirmed tariff.",
+  "extra": []
+}

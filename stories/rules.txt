@@ -1,0 +1,20 @@
+{
+  "status": "approved",
+  "genre": "Rules and tax",
+  "title": "Why sales alone cannot size a business",
+  "source": "msme",
+  "body": "The MSME categories test both annual turnover and investment in plant, machinery or equipment. Crossing either limit can change the answer.",
+  "note": "The revised thresholds apply from 1 April 2025, the effective date specified in the notification. See the amended classification clauses.",
+  "art": "bank",
+  "what": [
+    "India revised the limits for micro, small and medium enterprises. Each category has a ceiling for investment in plant and machinery or equipment and a separate ceiling for annual turnover."
+  ],
+  "why": "A workshop considering new machinery should check both amounts before estimating its category. The investment test can move a business into a larger band even if its sales barely move.",
+  "idea": "Start at micro. If either amount exceeds that limit, check both figures against the next category. A figure exactly at the ceiling still fits.",
+  "unknown": "The quick test cannot establish your official status. Grouping, valuation and the timing of reclassification depend on the Udyam rules and records.",
+  "try": "Use the eligible investment and turnover totals for your enterprise. The starting example sits exactly at the micro ceilings.",
+  "extra": [
+    "base",
+    "udyam"
+  ]
+}

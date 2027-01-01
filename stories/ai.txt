@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "AI and tech",
+  "title": "What a GPU hour buys an AI startup",
+  "source": "ai",
+  "body": "India’s shared computing programme allocated about 111.26 million GPU hours by the end of 2025–26.",
+  "note": "The electronics ministry’s year-end review reports approximately 111.26 million GPU hours allocated. This is the reported total. An allocation is permission to use capacity.",
+  "art": "chip",
+  "what": [
+    "The IndiaAI Mission makes shared computing available to approved users. A GPU is a processor that can perform many calculations in parallel. Time on it can be a large part of a model developer’s budget."
+  ],
+  "why": "A startup training a model may rent compute time instead of purchasing equipment. It still needs to budget for preparing data, checking the model and serving customer requests.",
+  "idea": "A GPU hour measures the use of a processor for an hour. A faster processor can complete more work in that time, so comparing hours alone can mislead.",
+  "unknown": "The allocation figure does not show actual use, cost per successful task or the revenue earned from it.",
+  "try": "For a recurring AI service, enter the monthly cost and the time your team saves after checking its work.",
+  "extra": []
+}

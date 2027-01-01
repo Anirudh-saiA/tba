@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "AI and tech",
+  "title": "When a faster first draft saves no time",
+  "body": "A UK Home Office evaluation found that some tasks took longer with an AI assistant. Your own review time matters.",
+  "source": "study",
+  "note": "The Home Office diary study reports that 4% of submitted tasks took longer. This is the study’s reported share of tasks, not a forecast for your team.",
+  "what": [
+    "In the trial, 4% of logged tasks took longer. Participants reported occasional incorrect or misleading outputs. The researchers also described the limits of relying on people’s estimates of time saved."
+  ],
+  "why": "Time a real job, such as preparing a customer quote, from the request to the final checked version. Recheck product codes, prices and promised delivery dates.",
+  "idea": "Use the difference between two comparable tasks. If you measured the whole job including review, enter no extra checking time in the calculator. Subtracting it again would count it twice.",
+  "unknown": "A government trial abroad cannot tell us what happens in your shop. Time freed up only has a financial benefit if you can put it to use.",
+  "try": "Change the checking time. See how much extra review would wipe out the value of the subscription.",
+  "art": "bill",
+  "extra": []
+}

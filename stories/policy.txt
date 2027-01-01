@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Economy",
+  "title": "When does a rate rise reach a borrower?",
+  "source": "policy",
+  "body": "The RBI raised its policy rate in December. A floating loan can respond later, on the reset date in the agreement.",
+  "note": "The policy committee raised the repo rate by 0.50 percentage points, from 5.50% to 6.00%. 5.50 + 0.50 = 6.00. Your lender sets the rate on your loan.",
+  "art": "bank",
+  "what": [
+    "On 4 December the Reserve Bank raised the policy repo rate from 5.50% to 6.00%. A lender may change your floating rate on a later date."
+  ],
+  "why": "Find the benchmark, the amount the lender adds to it and the next reset date in the agreement. A larger instalment or a longer repayment period changes how much cash your business needs.",
+  "idea": "The spread is the amount the lender adds to the benchmark. A fixed spread and a changing benchmark can produce a changing loan rate.",
+  "unknown": "The announcement alone cannot tell us how a particular loan will change. That depends on its terms.",
+  "try": "Choose Borrower and use the difference between two quoted rates to estimate the annual interest change on a constant balance.",
+  "extra": []
+}

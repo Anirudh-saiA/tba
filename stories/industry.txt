@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Economy",
+  "title": "Factory output rose as durable goods slipped",
+  "source": "industry",
+  "body": "In November, manufacturing grew 2.8% year on year. Output of long-lasting goods such as fridges fell 0.9%.",
+  "note": "November 2026, provisional, against November 2025. Manufacturing index (120.6 ÷ 117.3 − 1) × 100 ≈ 2.8%. Consumer durables (117.6 ÷ 118.7 − 1) × 100 ≈ −0.9%. These indices measure what factories made. They do not track shop sales.",
+  "art": "mill",
+  "what": [
+    "The provisional industrial figures for November tell two stories. Manufacturing output rose from the same month last year. Consumer durables, the category that includes home appliances, went the other way."
+  ],
+  "why": "A shop that sells fridges could check unsold stock and pending orders before using the national headline to plan a reorder.",
+  "idea": "An index follows output relative to a reference period. A large group of goods can grow even if part of it shrinks. The group’s direction depends on how much each part contributes.",
+  "unknown": "Factory output cannot tell us how quickly a particular retailer sold its stock. The estimate may also be revised.",
+  "try": "Choose the shop owner view below to see how another national figure differs from a supplier quote.",
+  "extra": []
+}

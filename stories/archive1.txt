@@ -1,0 +1,9 @@
+{
+  "status": "approved",
+  "genre": "Companies",
+  "title": "Revenue and profit tell different stories",
+  "source": "tcs",
+  "body": "A company can turn more work into sales while spending more to deliver it. TCS lists those costs separately, so you can check what remains.",
+  "note": "Compare the revenue and cost of revenue rows with operating profit in the consolidated statement.",
+  "art": ""
+}

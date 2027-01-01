@@ -1,0 +1,9 @@
+{
+  "status": "approved",
+  "genre": "Consumer traps",
+  "title": "What to look for on a loan summary",
+  "source": "kfs",
+  "body": "Find the repayment schedule and the annual cost of credit. A monthly payment on its own leaves out the time it will take to repay the loan.",
+  "note": "The RBI circular explains the Key Facts Statement and the repayment schedule.",
+  "art": ""
+}

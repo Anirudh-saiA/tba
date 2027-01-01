@@ -1,0 +1,20 @@
+{
+  "status": "approved",
+  "genre": "Rules and tax",
+  "title": "Which sales count towards an MSME limit?",
+  "body": "Exports are excluded from turnover for MSME classification. A business with several GST registrations must also check how they are grouped.",
+  "source": "base",
+  "note": "The underlying MSME notification covers aggregation in clause 3 and turnover in clause 5. The ceilings changed under S.O. 1364(E), effective 1 April 2025.",
+  "what": [
+    "The classification rules exclude exports of goods and services from turnover. Units registered under the same PAN are treated together for this test."
+  ],
+  "why": "A clothing maker with an export business and a local shop should first collect the relevant figures for the whole enterprise. Using the local shop alone can miss another domestic unit.",
+  "idea": "Classification turnover is a specially defined amount. It can differ from the total sales line in the annual accounts.",
+  "unknown": "This quick check cannot determine how a particular invoice is treated in your filings or when a change in status takes effect.",
+  "try": "Enter the combined investment and the applicable turnover after excluding exports.",
+  "art": "port",
+  "extra": [
+    "msme",
+    "udyam"
+  ]
+}

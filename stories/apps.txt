@@ -1,0 +1,19 @@
+{
+  "status": "approved",
+  "genre": "Consumer traps",
+  "title": "Who is behind that loan app?",
+  "body": "The RBI directory can help you check which regulated lender an app claims to work with.",
+  "source": "apps",
+  "note": "The finance ministry recorded 3,207 directory entries as of 22 December 2026. This is an entry count from the reply. It is not a count of approved lenders.",
+  "what": [
+    "The finance ministry reported 3,207 entries in the digital lending app directory. Regulated lenders submit the listings. The RBI explains that they appear as submitted."
+  ],
+  "why": "Before sharing documents, check the lender’s name against the RBI website under Citizen’s Corner. Look for the list of digital lending apps deployed by regulated entities. Also compare the lender named in the offer.",
+  "idea": "Checking the relationship and checking the cost are separate steps. A directory match alone cannot establish whether the terms meet your needs.",
+  "unknown": "The directory does not independently validate every listing or the offer on your phone. Contact the lender through its official website if details differ.",
+  "try": "Use the full offer to compare the financed cost against the amount you could pay today.",
+  "art": "bill",
+  "extra": [
+    "dla"
+  ]
+}

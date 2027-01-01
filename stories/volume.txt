@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Run a business",
+  "title": "How many scans pay for an X-ray lab?",
+  "body": "A teaching example shows how an X-ray lab covers its annual fixed costs after 3,000 tests.",
+  "source": "lab",
+  "note": "SBTET Telangana, break-even example. Fixed costs of ₹2,40,000 divided by ₹200 − ₹120 per scan give 3,000 scans. These are classroom figures.",
+  "what": [
+    "The lab charges ₹200 for a test and spends ₹120 each time. That leaves ₹80 per test to help cover the annual fixed costs of ₹2,40,000."
+  ],
+  "why": "An owner thinking about a discount should calculate how many extra appointments it takes to pay for the lower price. Then check whether the lab can fit those appointments into its schedule.",
+  "idea": "Contribution is the selling price minus the cost that comes with the next sale. Once contributions cover fixed costs, another sale adds to operating profit if the cost assumptions still hold.",
+  "unknown": "The example gives no forecast of demand. Equipment limits and overtime could change the cost of additional tests.",
+  "try": "Lower the price while holding the cost still and watch what happens to the required number of tests.",
+  "art": "bill",
+  "extra": []
+}

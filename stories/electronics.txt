@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "AI and tech",
+  "title": "Electronics exports rise nearly 30%",
+  "source": "electronics",
+  "body": "India shipped more electronics abroad by value. A higher bill can mean more devices, a pricier mix, or both.",
+  "note": "Exports went from ₹3,26,987 crore in 2024–25 to ₹4,24,086 crore in 2025–26. (4,24,086 ÷ 3,26,987 − 1) × 100 = 29.70%, rounded to two decimals.",
+  "art": "port",
+  "what": [
+    "Commerce Ministry figures show a rise in electronics exports from ₹3,26,987 crore to ₹4,24,086 crore across the two financial years."
+  ],
+  "why": "A supplier selling packaging to exporters needs a count of shipments or devices. More valuable electronics could raise export revenue without creating a proportionate need for boxes.",
+  "idea": "Export value adds up quantities multiplied by prices across products. The total can change because of prices, volumes or the type of electronics shipped.",
+  "unknown": "The two rupee amounts cannot tell us how many devices were shipped or how much of each device was made locally.",
+  "try": "If you are automating export paperwork, estimate how much time it saves after checking each form.",
+  "extra": []
+}

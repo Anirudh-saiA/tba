@@ -1,0 +1,19 @@
+{
+  "status": "approved",
+  "genre": "Consumer traps",
+  "title": "The fee that a monthly instalment hides",
+  "source": "kfs",
+  "body": "A fee due today raises borrowing costs even when the monthly payment stays the same. Check the total charges and the repayment schedule together.",
+  "note": "The RBI’s disclosure framework for retail and small-business term loans includes charges in the annual percentage rate.",
+  "art": "bill",
+  "what": [
+    "The RBI’s Key Facts Statement sets out the information borrowers should see for covered loans. It brings the repayment schedule and borrowing charges together."
+  ],
+  "why": "A business buying a refrigerator on instalments should ask how much is due at delivery and how much is due each month. A small processing fee can matter on a short loan.",
+  "idea": "Upfront charges reduce the amount of credit you effectively get. Keeping the same payments while receiving less credit raises the effective cost.",
+  "unknown": "The advertised instalment may leave out charges, insurance or a final payment. Ask for the full schedule. The checker assumes equal monthly instalments with no final lump sum.",
+  "try": "Change the upfront fee to zero and compare the total cost and the effective annual rate.",
+  "extra": [
+    "loan"
+  ]
+}

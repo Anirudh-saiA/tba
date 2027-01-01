@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict')
+const q=require('../src/quick.js'),d=require('../site/news.json'),f=require('../src/feed.js')
+assert.deepEqual(d,require('../src/dispatch.json'))
+assert(f.validFX(d.fx))
+const expected=[20,12,18000,4200,25,320,6.4,6000000,80,56,1180,1000,20,6000,99/3.5,70]
+Object.values(q).flat().forEach(([, ,x,,y,,fn],i)=>assert(Math.abs(fn(x,y)-expected[i])<1e-6))
+assert.equal(Object.values(q).flat().length,16)
+for(const k of Object.keys(q))assert(d.items.some(x=>x.genre===k))
+const check=t=>f.classify(t,'Mint','https://www.livemint.com/test',Date.now())
+assert(!check('Setbacks charge very high fees for a startup').some(x=>x.genre==='consumer-traps'))
+assert(check('US stock market outlook').some(x=>x.label==='US equity markets'))
+console.log(new Set(d.items.map(x=>x.link)).size,'distinct links,',new Set(d.items.map(x=>x.source)).size,'sources. Passed 16 quick checks and feed tests.')

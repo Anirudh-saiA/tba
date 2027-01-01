@@ -1,0 +1,10 @@
+{
+ "markets":["Markets","report-card","bank","Read the results","Follow the money from a company’s sales to the profit left for its owners.","tcs","infosys"],
+ "economy":["Economy","india","mill","Read the economy","What changed in prices, borrowing costs, output and the rupee?","industry","policy"],
+ "companies":["Companies","splitter","post","Inside a business","How a company makes money, where it spends it and what it keeps.","lead","postalservice","rail"],
+ "startups":["Startups","share","seed","Funding and ownership","Find out where the money comes from and how a new round changes your stake.","fund","dilution"],
+ "run-a-business":["Run a business","break-even","shop","At the counter","Practical decisions about prices, orders and the cost of staying open.","export","volume"],
+ "rules-and-tax":["Rules and tax","size","port","Check the rule","Which totals count, which dates matter and where to read the actual rule.","rules","exports"],
+ "ai-and-tech":["AI and tech","ai-value","chip","The business of AI","AI revenue, computing costs and the time a tool really saves.","tcsai","ai","aicost","electronics"],
+ "consumer-traps":["Consumer traps","true-cost","bill","Before you pay","Look up the lender and add up the full cost before signing anything.","apps","fees"]
+}

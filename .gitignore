@@ -1,0 +1,13 @@
+.openai/
+TBA-Prompt.txt
+TBA-Classic.html
+site/*.html
+site/news.json
+site/assets/generated.json
+site/assets/dispatch.js
+site/assets/press.js
+site/assets/style.css
+*.tmp
+.DS_Store
+node_modules/
+.env*

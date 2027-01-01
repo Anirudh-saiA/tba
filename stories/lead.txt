@@ -1,0 +1,18 @@
+{
+  "status": "approved",
+  "genre": "Companies",
+  "source": "post",
+  "title": "India Post earned 64% more per parcel",
+  "body": "In 2025–26, bookings grew by just 5.3%. How did parcel revenue rise nearly 73%?",
+  "one": "India Post earned an average of ₹151.39 per domestic parcel in 2025–26, up from ₹92.27 a year earlier.",
+  "what": [
+    "In a written reply to Parliament, the communications ministry reported 749.64 lakh domestic parcels and ₹1,134.91 crore in revenue for 2025–26. The previous year it recorded 712.01 lakh parcels and ₹656.94 crore.",
+    "Bookings went up a little. Revenue went up much more. Dividing each year’s revenue by its parcel count tells us what the average parcel brought in."
+  ],
+  "why": "Imagine you send cotton shirts to customers across India. Your courier bill depends on the weight, destination and service you choose. Before changing your delivery charge, compare the price of sending the same shirt to the same postcode using the same service.",
+  "idea": "An average can rise even if every listed price stays the same. Suppose more customers choose an expensive express service. That shift alone would lift the revenue per parcel. Businesses call this a change in the sales mix.",
+  "unknown": "The table does not separate price changes from changes in weight, distance or service. It gives no cost per parcel either, so we cannot say whether India Post made more profit.",
+  "try": "If you ship orders, include packing and postage in the costs below. Use sales and costs from the same period to see how much money remains.",
+  "corrections": "No corrections recorded for this edition. Any change will be listed here with its date, the original figure and the corrected one.",
+  "art": "post"
+}

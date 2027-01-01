@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Markets",
+  "title": "Infosys made more profit. Why did its margin fall?",
+  "body": "Infosys kept ₹15.89 per ₹100 of sales in the September quarter, down from ₹16.55 a year earlier.",
+  "source": "infosys",
+  "note": "July–September 2026 against July–September 2025, consolidated figures in ₹ crore. Use profit attributable to owners. 7,823 ÷ 49,244 × 100 ≈ ₹15.89. A year earlier, 7,364 ÷ 44,490 × 100 ≈ ₹16.55.",
+  "what": [
+    "Sales rose from ₹44,490 crore to ₹49,244 crore. Net profit for the owners rose from ₹7,364 crore to ₹7,823 crore. Both grew, but sales grew faster."
+  ],
+  "why": "An agency might take on a big client at a thinner margin. It can earn more in total while keeping less from each rupee it bills. That is one way the two measures can move apart.",
+  "idea": "Profit measures the amount left. Margin divides that amount by revenue, which helps you compare quarters of different sizes.",
+  "unknown": "The ratio alone cannot tell us whether a client, staff costs or tax drove the change. The agency example illustrates the arithmetic.",
+  "try": "Select Infosys. Switch the year and compare profit with sales.",
+  "art": "bank",
+  "extra": []
+}

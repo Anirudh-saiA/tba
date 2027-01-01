@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Companies",
+  "title": "Odisha gets the go-ahead for freight lines",
+  "source": "rail",
+  "body": "The approved routes would give coal producers a new way to reach the railway. Freight customers still need to wait for construction.",
+  "note": "Planned length in Odisha is about 163 km. The Budhapank–Luburi route adds 113 km and the Balaram–Putagadia–Tentuloi route adds 50 km. 113 + 50 = 163 km.",
+  "art": "track",
+  "what": [
+    "Two approved rail routes in Odisha would connect coal-producing areas to the rail network. The plan includes links through Angul district."
+  ],
+  "why": "A supplier can keep today’s transport quote alongside a future rail estimate. A road leg may still be needed between the dispatch point and a loading station.",
+  "idea": "The first mile is the journey from the source to the transport network. Its cost can matter as much as the long journey that follows.",
+  "unknown": "The announcement does not give the price a specific business will pay or establish when it can start booking freight.",
+  "try": "Enter the cost of moving goods in Other costs, then compare it with a different written quote.",
+  "extra": []
+}

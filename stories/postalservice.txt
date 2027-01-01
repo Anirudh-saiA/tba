@@ -1,0 +1,17 @@
+{
+  "status": "approved",
+  "genre": "Companies",
+  "title": "How a small exporter can use India Post",
+  "source": "post",
+  "body": "India Post says its export centres help artisans and small businesses send parcels abroad. Ask the centre which paperwork your shipment needs.",
+  "note": "The ministry’s reply describes the role of Dak Niryat Kendras. It does not specify a guaranteed delivery time.",
+  "art": "port",
+  "what": [
+    "The communications ministry says Dak Niryat Kendras help small exporters and artisans send goods through the post. For an occasional seller, getting the shipping paperwork right is part of the cost of fulfilling an order."
+  ],
+  "why": "Before quoting for a parcel of handmade scarves, weigh the packed parcel, identify the destination and ask which forms the shipment needs. Set aside money for the box and labels too.",
+  "idea": "A delivered price covers more than the item. A seller who pays for delivery has to allow for packing and postage when working out what remains.",
+  "unknown": "The reply does not give a delivery guarantee or the postage for a specific international parcel.",
+  "try": "Include packing and postage under Other costs. Use sales and expenses for the same set of orders.",
+  "extra": []
+}
