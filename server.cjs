@@ -19,7 +19,25 @@ const server=http.createServer((req,res)=>{
   })
 })
 server.on('error',error=>{console.error('Could not start TBA: '+error.message);console.error('If port 4173 is in use, close the previous TBA server and retry.');process.exitCode=1})
+let refreshing=false
+async function refreshNews(){
+  if(refreshing||process.argv.includes('--no-refresh'))return
+  refreshing=true
+  try{
+    const {update}=require('./refresh.cjs')
+    if(await update()){
+      const data=JSON.parse(fs.readFileSync(path.join(__dirname,'src/dispatch.json'),'utf8'))
+      const tmp=path.join(ROOT,'news.json.tmp')
+      fs.writeFileSync(tmp,JSON.stringify(data))
+      fs.renameSync(tmp,path.join(ROOT,'news.json'))
+      console.log('News cache refreshed.')
+    }
+  }catch(err){console.warn('News refresh failed; keeping previous snapshot:',err.message)}
+  finally{refreshing=false}
+}
 server.listen(PORT,HOST,()=>{
+  refreshNews()
+  setInterval(refreshNews,900000).unref()
   console.log('TBA is running at http://127.0.0.1:4173/')
   console.log('Keep this window open. Press Ctrl+C to stop.')
   if(process.platform==='win32'&&!process.argv.includes('--no-browser')){

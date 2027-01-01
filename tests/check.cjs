@@ -90,6 +90,7 @@ new Function(preview.split('<script>')[1].split('</script>')[0])
 const refs = JSON.parse(read('src/sources.json'))
 const valid = new Set(Object.values(refs).map(x=>new URL(x[3]).href))
 valid.add(feed.fxURL)
+for(const [,url] of JSON.parse(read('src/socials.json')))valid.add(new URL(url).href)
 for(const it of snapshot.items){
   assert.ok(feed.permitted(it.link,it.source))
   valid.add(new URL(it.link).href)
@@ -104,6 +105,7 @@ for(const [file,html] of [...Object.entries(site),['bundle',preview]]){
   const ids=Array.from(html.matchAll(/\sid="([^"]*)"/g),m=>m[1])
   assert.equal(ids.length,new Set(ids).size)
   assert.ok(html.includes('For learning only. Not investment advice.'))
+  for(const [,url] of JSON.parse(read('src/socials.json')))assert.ok(html.includes('href="'+url+'"'),url)
   for(const [,link] of html.matchAll(/\s(?:src|href)="([^"]+)"/g)){
     if(link.startsWith('data:'))continue
     if(link.startsWith('https://')){

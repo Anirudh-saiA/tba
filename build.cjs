@@ -33,13 +33,13 @@ const dates=Object.keys(snap.sources).length?Math.max(...Object.values(snap.sour
 function sourceDesk(genre='',extended=false){
  const selected=feed.pick(snap.items,genre,extended?2000:6)
  return `<section class="section wire" id="${id('updates')}" data-wire="${genre}" data-limit="${extended?2000:6}">
- ${sectionLabel(extended?'Latest news':'Latest news',`<button type="button" class="refresh">${icon('reset',17)} Refresh Akashvani</button>`)}
+ ${sectionLabel(extended?'Latest news':'Latest news',`<button type="button" class="refresh">${icon('reset',17)} Check for updates</button>`)}
  <p class="info">Read each report on the publisher’s site. Images come from publisher feeds where available. TBA illustrations stand in for missing images.</p>
  ${extended?`<div class="filters"><button data-filter="" aria-pressed="true">All topics</button>${Object.entries(desks).map(([k,d])=>`<button data-filter="${k}" aria-pressed="false">${d[0]}</button>`).join('')}</div>`:''}
  ${extended?`<div class="picker"><select aria-label="Publisher"><option value="">All publishers</option>${Object.keys(feed.hosts).filter(n=>snap.items.some(it=>it.source===n)).sort().map(n=>`<option>${n}</option>`).join('')}</select><input type="search" aria-label="Filter topics" placeholder="Find a topic or company"></div><p class="info profile" aria-live="polite"></p>`:''}
  <div class="wirelist">${selected.map((w,i)=>`<a href="${esc(w.link)}" target="_blank" rel="noopener noreferrer">${i<3?picture({art:desks[w.genre][2]}):''}<span class="cap">${w.source}</span><b>${esc(w.heading||w.label)}</b><time>${w.observed?'Seen ':''}${feed.when(w.when,w.dateOnly)}</time></a>`).join('')}</div>
  <div class="wirefoot"><span role="status">Saved edition · ${feed.when(dates)}</span>${extended?'':link('wire','All news by publisher','','plainlink')}</div>
- ${extended?`<details class="proof"><summary>How the feed works ${icon('down',15)}</summary><div class="math"><p>Akashvani’s public news API supplies business and national links. This page checks for changes every 15 minutes while open. Newspaper links are saved at build time. Last successful checks in this copy — ${Object.entries(feed.papers).map(([id,[name]])=>name+" ("+id+") · "+(snap.sources[id]?feed.when(snap.sources[id]):"unavailable")).join(". ")}. ${['rbi','rbin','sebi','pib'].map((k,i)=>['RBI news','RBI circulars','SEBI','PIB'][i]+' · '+(snap.sources[k]?feed.when(snap.sources[k]):'unavailable')).join('. ')}. “Seen” means the feed omitted a publication date.</p><p>We match topic words and keep the latest link per publisher and topic. These labels can miss context. Read the original before relying on it. TBA articles go through a separate review.</p></div></details>`:''}
+ ${extended?`<details class="proof"><summary>How the feed works ${icon('down',15)}</summary><div class="math"><p>Akashvani’s public news API supplies business and national links. This page checks for changes every 15 minutes while open. The local server refreshes the full news snapshot every 15 minutes. Standalone copies check Akashvani and retain the saved newspaper links. Last successful checks in this copy — ${Object.entries(feed.papers).map(([id,[name]])=>name+" ("+id+") · "+(snap.sources[id]?feed.when(snap.sources[id]):"unavailable")).join(". ")}. ${['rbi','rbin','sebi','pib'].map((k,i)=>['RBI news','RBI circulars','SEBI','PIB'][i]+' · '+(snap.sources[k]?feed.when(snap.sources[k]):'unavailable')).join('. ')}. “Seen” means the feed omitted a publication date.</p><p>We match topic words and keep the latest link per publisher and topic. These labels can miss context. Read the original before relying on it. TBA articles go through a separate review.</p></div></details>`:''}
  </section>`
 }
 
@@ -65,12 +65,13 @@ const cite=(key,full=false)=>{const [name,date,label,url]=refs[key];return `<a c
 const small=(s,pre='')=>`<span class="cap">${pre}${esc(s)}</span>`
 const check=(s,body,cl='')=>`<details class="proof ${cl}"><summary>${s} ${icon('down',15)}</summary><div class="math">${body}</div></details>`
 const method=(s)=>check('Check it yourself',`<p>${esc(s.note)}</p>${cite(s.source,true)}`)
+const socials=()=>json('src/socials.json').map(([name,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`).join('')
 const header=()=>`<a class="skip" href="${href(page,'main')}">Skip to content</a>
 <header id="${id('top')}" class="mast">
  <div class="mastline">${logo()}<div class="date"><span>India edition</span><time data-today>${feed.when(dates,true)}</time></div>
  <div class="tools">${link("tools","Free tools","","wireTop")}<button class="find" aria-label="Search this edition">${icon('search',22)}<span>Search</span></button>
  <details class="pull"><summary>${icon('menu',22)} <span>Menu</span></summary>
- <nav class="menu" aria-label="Sections">${link('index','About TBA','about')+link('index','Topics and tools','topics')+subjects.map(li).join('')+link('index','Articles','articles')+link('wire','Latest news')+link('tools','All tools')+link('index','Follow TBA','follow')}</nav></details></div></div>
+ <nav class="menu" aria-label="Sections">${link('index','About TBA','about')+link('index','Topics and tools','topics')+subjects.map(li).join('')+link('index','Articles','articles')+link('wire','Latest news')+link('tools','All tools')+link('index','Follow TBA','follow')}<div class="menuSocial" aria-label="Social channels">${socials()}</div></nav></details></div></div>
  <div class="rates">${link('wire','Latest news ↗')}<a href="${feed.fxURL}" target="_blank" rel="noopener noreferrer" title="Reference rate for one US dollar in rupees via Frankfurter" data-rate>USD / INR ₹${snap.fx.rate} · ECB · ${feed.when(Date.parse(snap.fx.date),true)}</a></div>
 </header>`
 function search(){
@@ -83,7 +84,7 @@ function search(){
  <div class="matches">${list.map(([p,title,label,k,other])=>`<a data-search="${esc([title,label,other].join(' ').toLowerCase())}" href="${href(p,k)}">${small(label)}<b>${esc(title)}</b></a>`).join('')}</div>
  <p class="notFound" hidden>No matches. Try “parcel”, “EMI” or “GDP”.</p></div></dialog>`
 }
-const foot=()=>`<footer id="${id('follow')}"><div class="follow"><h2>Follow TBA</h2><span>Social channels coming soon</span></div><div class="mastline">${logo()}<p>Where business makes sense.</p>${link(page,'Back to top','top','toplink')}</div><div class="notes"><span>Free daily business reading for India. No accounts or tracking.</span><strong>For learning only. Not investment advice.</strong></div></footer>${search()}`
+const foot=()=>`<footer id="${id('follow')}"><div class="follow"><h2>Follow TBA</h2><nav class="socialLinks" aria-label="Follow The Business Algorithm">${socials()}</nav></div><div class="mastline">${logo()}<p>Where business makes sense.</p>${link(page,'Back to top','top','toplink')}</div><div class="notes"><span>Free daily business reading for India. No accounts or tracking.</span><strong>For learning only. Not investment advice.</strong></div></footer>${search()}`
 const postData=[['2023–24',755.47,578.42],['2024–25',656.94,712.01],['2025–26',1134.91,749.64]]
 const money=n=>n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})
 const series=[

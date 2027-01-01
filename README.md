@@ -9,11 +9,11 @@ Node.js 22 or later. The compiled globe and local fonts are checked in so a norm
     npm test
     node refresh.cjs
 
-The first command builds site/ and the single HTML edition, then runs offline checks. The second reads external sources and rebuilds both editions. To keep a private local build updated, run node refresh.cjs --watch. Reopen your local file to see a new edition. Browser news panels also check Akashvani every 15 minutes when visible. The downloadable source archive and local copies do not change with the scheduled Library refresh.
+The first command builds site/ and the single HTML edition, then runs offline checks. The second reads external sources and rebuilds both editions. To keep a private local build updated, run node refresh.cjs --watch. Reopen your local file to see a new edition. The Node local server refreshes all reachable feeds every 15 minutes, including when no page is open. Browser news panels check the new snapshot and Akashvani every 15 minutes when visible. Python serves the downloaded snapshot and does not run the Node refresh process. The repository snapshot is refreshed by a scheduled task. An already downloaded copy does not receive repository code changes; use the Node server for fresh news or download the latest ZIP.
 
 ## Editorial workflow
 
-Edit stories/*.txt as JSON and configure src/desks.json, src/sources.json and src/edition.json. Only approved stories are included. Change social destinations in the footer and configure the official links when available. All eight main tools appear beside their topics. The additional checks live on topic and tools pages.
+Edit stories/*.txt as JSON and configure src/desks.json, src/sources.json and src/edition.json. Only approved stories are included. Change social destinations in src/socials.json. The footer and menu show the same official links. All eight main tools appear beside their topics. The additional checks live on topic and tools pages.
 
 src/feed.js contains domain validation, filtering and topic rules. refresh.cjs combines news, official notices and the ECB reference via Frankfurter. site/news.json is a static snapshot. Publisher headlines retain their attribution. Feed classifications can be wrong. Seen denotes observation time when the publisher omits a date. Archived figures have their own dates. Check publisher permissions before any public distribution, especially for headlines, images and restricted RSS feeds. Some RBI links may time out. Do not treat cached values as live quotes.
 

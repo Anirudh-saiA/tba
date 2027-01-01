@@ -99,6 +99,20 @@
   // Source links only. Never use article text, cookies, device IDs or form data in requests.
   const memory=new Map()
   let clock=0
+  let latestDispatch=null
+  async function readDispatch(){
+    if(!/^https?:$/.test(location.protocol))return null
+    try{
+      const r=await fetch('news.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(9000)})
+      if(!r.ok)return null
+      const data=await r.json()
+      if(!data||!Array.isArray(data.items)||!data.sources)return null
+      const changed=Math.max(...Object.values(data.sources).filter(Number.isFinite))
+      if(!Number.isFinite(changed))return null
+      if(changed>=Math.max(...Object.values(TBAData.dispatch.sources)))latestDispatch=data
+      return latestDispatch
+    }catch{return null}
+  }
   async function readAir(key,force){
     const cached=memory.get(key)
     if(cached?.pending)return cached.pending
@@ -123,7 +137,7 @@
     if(!block)return
     let genre=block.dataset.wire,list=$('.wirelist',block),status=$('[role=status]',block),button=$('button.refresh',block)
     const {items,sources}=TBAData.dispatch
-    const snapshot=DeskFeed.when(Math.max(...Object.values(sources)))
+    const snapshot=()=>DeskFeed.when(Math.max(...Object.values(latestDispatch?.sources||sources)))
     const pub=$('select',block),q=$('input',block)
     pub?.addEventListener('change',paint)
     q?.addEventListener('input',paint)
@@ -131,7 +145,7 @@
       const name=pub?.value
       if(pub) $('.profile',block).textContent=Object.values(DeskFeed.papers).find(row=>row[0]===name)?.[2]||({Inc42:'Indian startups and technology',RBI:'Banking notices and monetary policy',SEBI:'Capital markets and regulatory filings',PIB:'Government press releases',Akashvani:'Public broadcaster · national and business updates'}[name]||'')
       const include=x=>(!name||x.source===name)&&(!q||(x.source+' '+(x.heading||'')+' '+x.label+' '+x.link.replaceAll('-',' ')).toLowerCase().includes(q.value.trim().toLowerCase()))
-      const rows=DeskFeed.pick(DeskFeed.merge(items,...Array.from(memory.values()).map(t=>t.items||[])).filter(include),genre,Number(block.dataset.limit))
+      const rows=DeskFeed.pick(DeskFeed.merge(latestDispatch?.items||items,...Array.from(memory.values()).map(t=>t.items||[])).filter(include),genre,Number(block.dataset.limit))
       list.replaceChildren()
       for(const entry of rows){
         const a=element('a')
@@ -154,15 +168,17 @@
     }
     async function refresh(force=false){
       if(document.hidden||page.hidden||button.disabled)return
-      if(!navigator.onLine){status.textContent='Offline · Saved links from '+snapshot;return}
+      if(!navigator.onLine){status.textContent='Offline · Saved links from '+snapshot();return}
       button.disabled=true;block.setAttribute('aria-busy','true')
-      status.textContent='Checking Akashvani…'
+      status.textContent='Checking for updates…'
       const keys=block.dataset.wire?['business','national',...({'startups':['start'],'ai-and-tech':['tech']}[block.dataset.wire]||[])]:Object.keys(DeskFeed.endpoints)
       try{
-        const received=(await Promise.all(keys.map(k=>readAir(k,force)))).filter(Boolean)
+        const [fresh,results]=await Promise.all([readDispatch(),Promise.all(keys.map(k=>readAir(k,force)))])
+        const received=results.filter(Boolean)
+        if(fresh&&pub){for(const name of new Set(fresh.items.map(x=>x.source))){if(!Array.from(pub.options).some(o=>o.value===name)){const option=element('option',name);pub.append(option)}}}
         paint()
         const checked=received.length?DeskFeed.when(Math.max(...received.map(x=>x.timestamp))):''
-        status.textContent=received.length?(received.length===keys.length?'Akashvani checked · ':'Partial update · ')+checked+' · Snapshot updated '+snapshot:'Update unavailable. Showing saved links · '+snapshot
+        status.textContent=received.length?(received.length===keys.length?'Akashvani checked · ':'Partial update · ')+checked+' · Snapshot updated '+snapshot():(fresh?'News snapshot · ':'Update unavailable. Showing saved links · ')+snapshot()
       }finally{button.disabled=false;block.removeAttribute('aria-busy')}
     }
     all('[data-filter]',block).forEach(b=>b.addEventListener('click',()=>{
@@ -304,7 +320,7 @@
       for(const a of initial){a.hidden=!a.dataset.search.includes(q);if(!a.hidden)n++}
       all('.externalMatch',list).forEach(a=>a.remove())
       if(q.length>=2){
-        const rows=DeskFeed.pick(DeskFeed.merge(TBAData.dispatch.items,...Array.from(memory.values()).map(t=>t.items||[])).filter(x=>(x.source+' '+(x.heading||x.label)).toLowerCase().includes(q)),null,20)
+        const rows=DeskFeed.pick(DeskFeed.merge(latestDispatch?.items||TBAData.dispatch.items,...Array.from(memory.values()).map(t=>t.items||[])).filter(x=>(x.source+' '+(x.heading||x.label)).toLowerCase().includes(q)),null,20)
         for(const x of rows){
           const a=element('a','','externalMatch')
           a.href=x.link;a.rel='noopener noreferrer';a.target='_blank'
