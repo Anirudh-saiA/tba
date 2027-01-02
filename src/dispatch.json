@@ -2,23 +2,549 @@
   "sources": {
     "rbin": 1798709302001,
     "rbi": 1798709302063,
-    "start": 1798788527517,
-    "sebi": 1798788530162,
-    "tech": 1798788528163,
-    "business": 1798788527493,
-    "national": 1798788526705,
-    "pib": 1798788528608,
-    "et": 1798788527192,
-    "minte": 1798788526997,
-    "mintm": 1798788527001,
-    "mint": 1798788527036,
-    "ie": 1798788526767,
-    "hindu": 1798788526577,
-    "fx": 1798788526543,
-    "bs": 1798788528056,
-    "inc42": 1798788527422
+    "start": 1798856455813,
+    "sebi": 1798856452466,
+    "tech": 1798856455072,
+    "business": 1798856455999,
+    "national": 1798856456386,
+    "pib": 1798856452942,
+    "et": 1798856450841,
+    "minte": 1798856451046,
+    "mintm": 1798856451017,
+    "mint": 1798856451020,
+    "ie": 1798856451205,
+    "hindu": 1798856450696,
+    "fx": 1798856450524,
+    "bs": 1798856452273,
+    "inc42": 1798856454161
   },
   "items": [
+    {
+      "source": "PIB",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358239",
+      "when": 1798856452941,
+      "genre": "companies",
+      "label": "Production capacity",
+      "observed": true,
+      "dateOnly": false
+    },
+    {
+      "source": "Indian Express",
+      "link": "https://indianexpress.com/article/business/india-crude-oil-imports-december-russian-discounts-hormuz-attacks-11030154/",
+      "when": 1798855841000,
+      "genre": "economy",
+      "label": "International trade",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "How Russian discounts, Hormuz attacks reshaped India’s crude import basket in December",
+      "photo": "https://images.indianexpress.com/2027/01/tanker-2_20270102020905.jpg"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+      "when": 1798853863000,
+      "genre": "companies",
+      "label": "Company performance",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Cupid says FY27 revenue could exceed ₹880 crore guidance, PAT to beat ₹275 crore target",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/cupid_1798853808210_DulK_1798853821853_5Nee_fbe59d27-b4bf-4777-ae73-2d907ea64cd3_w8Ps.png"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html",
+      "when": 1798852947000,
+      "genre": "ai-and-tech",
+      "label": "Adani · Computing power for AI",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Adani bets ₹2.5 lakh cr on nuclear energy, commits $100 bn to AI data centres in 5-pronged expansion: Details here",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/INDIA-SUMMIT-GUJARAT-12_1704869725560_1798852330452_bw39_c726595a-1046-416e-a456-5ffb6cd5f97b_nBF8.JPG"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html",
+      "when": 1798848601000,
+      "genre": "companies",
+      "label": "Adani · Deals and acquisitions",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Of a law tweak and Adani’s cement mega merger",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/AMBUJA-CEMENTS-STAKE--0_1729599546811_1798815000070_lCtu_f55e7207-3204-495b-b95f-452f3cfadef1_zEO6.JPG"
+    },
+    {
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
+      "when": 1798827614000,
+      "genre": "companies",
+      "label": "BYD · Sales and deliveries",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "BYD's global sales growth hits six-year low as competition squeezes EV giant",
+      "photo": ""
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/companies/news/gucci-vips-boycott-brand-after-kering-ceo-luca-de-meo-s-leaked-remarks-spark-global-backlash-milked-like-cows-11798820724622.html",
+      "when": 1798823226000,
+      "genre": "companies",
+      "label": "Leadership changes",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows’",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Italy-Fashion-Gucci-Backlash-0_1798820380653_DQfJ__1798821209161_GcpG_1798821209280_RReF_9a39c556-ee00-4b31-8fb0-e3fd36960c21_XWRu.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+      "when": 1798822174000,
+      "genre": "ai-and-tech",
+      "label": "Adani · Computing power for AI",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+      "photo": "https://th-i.thgim.com/public/incoming/ux2n07/article71881337.ece/alternates/LANDSCAPE_1200/IMG_bl30_Adanipic2_2_1_FCGS6PI7.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+      "when": 1798822174000,
+      "genre": "companies",
+      "label": "Adani · Production capacity",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+      "photo": "https://th-i.thgim.com/public/incoming/ux2n07/article71881337.ece/alternates/LANDSCAPE_1200/IMG_bl30_Adanipic2_2_1_FCGS6PI7.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
+      "when": 1798820618000,
+      "genre": "companies",
+      "label": "Sales and reported profit",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+      "photo": "https://th-i.thgim.com/public/business/ho8ak5/article71880109.ece/alternates/LANDSCAPE_1200/Pawan.jpg"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+      "when": 1798819687000,
+      "genre": "rules-and-tax",
+      "label": "Customs rules and tariffs",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/copperrrrrr_1798818453931_stEW_1798818458525_uJwt_b74927a1-9afb-4b08-8d0b-19391aba3640_RPfG.png"
+    },
+    {
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/companies/news/adani-group-plans-2-5-trillion-nuclear-bet-100-bn-for-ai-data-centres-127010101051_1.html",
+      "when": 1798819296000,
+      "genre": "ai-and-tech",
+      "label": "Adani · Computing power for AI",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Adani group plans ₹2.5 trillion nuclear bet, $100 bn for AI data centres",
+      "photo": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1270101/full-127010101051.jpg"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
+      "when": 1798818744000,
+      "genre": "markets",
+      "label": "DMart · Company results and earnings",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/DMart_1798818658088_GGek_1798818668780_spwk_9a6e2037-303e-482f-8357-427c94c924ac_1Jep.png"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
+      "when": 1798818744000,
+      "genre": "companies",
+      "label": "DMart · Company performance",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/DMart_1798818658088_GGek_1798818668780_spwk_9a6e2037-303e-482f-8357-427c94c924ac_1Jep.png"
+    },
+    {
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/commerce-dept-textile-ministry-understood-to-be-working-on-new-rodtep-framework-for-exporters-sources/articleshow/137228378.cms",
+      "when": 1798817633000,
+      "genre": "run-a-business",
+      "label": "Markets for Indian exporters",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Commerce dept, textile ministry understood to be working on new RoDTEP framework for exporters: Sources",
+      "photo": ""
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+      "when": 1798817420000,
+      "genre": "economy",
+      "label": "Currency markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+      "photo": "https://th-i.thgim.com/public/incoming/iku333/article71880026.ece/alternates/LANDSCAPE_1200/iStock-2260029287%207.jpg"
+    },
+    {
+      "source": "Inc42",
+      "link": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+      "when": 1798817322000,
+      "genre": "consumer-traps",
+      "label": "NPCI · Payment apps and everyday transfers",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg"
+    },
+    {
+      "source": "Inc42",
+      "link": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+      "when": 1798817322000,
+      "genre": "companies",
+      "label": "NPCI · The network behind digital payments",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg"
+    },
+    {
+      "source": "Inc42",
+      "link": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+      "when": 1798817322000,
+      "genre": "run-a-business",
+      "label": "NPCI · Taking digital payments",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg"
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/new-rbi-rules-on-cyber-fraud-loan-recovery-and-customer-protection-take-effect/",
+      "when": 1798816524000,
+      "genre": "consumer-traps",
+      "label": "RBI · Consumer warnings and fraud prevention",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "New RBI rules on cyber fraud, loan recovery and customer protection take effect",
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/01/rbi-2.png"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-gets-relief-with-extension-of-customs-duty-exemption-for-cotton/article71880515.ece",
+      "when": 1798813991000,
+      "genre": "rules-and-tax",
+      "label": "Customs rules and tariffs",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
+      "photo": ""
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/companies/people/who-is-sajin-mangalathu-air-indias-new-chief-digital-and-technology-officer-iit-madras-iim-bangalore-alumnus-11798809226026.html",
+      "when": 1798813355000,
+      "genre": "ai-and-tech",
+      "label": "Air India · Business technology",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/217917_1798813325838_4U9W_1798813329445_KcyZ_85c95204-5f89-40ab-bd89-240a666d73da_YDvy.jpg"
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/rbi-reports-166-88-billion-forex-inflows-under-special-swap-facility/",
+      "when": 1798812784000,
+      "genre": "economy",
+      "label": "RBI · Currency markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "RBI reports $166.88 billion forex inflows under special swap facility",
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/03/Blog_Paytm_RBI-Guidelines-for-UPI-Frauds-in-Banks-800x500-1.jpg"
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/indias-forex-reserves-cross-702-billion-mark/",
+      "when": 1798812076000,
+      "genre": "economy",
+      "label": "Currency markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "India’s forex reserves cross $702 billion mark",
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2024/06/India-foreign-exchange.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+      "when": 1798812005000,
+      "genre": "economy",
+      "label": "Currency markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "India's forex kitty jumps $1.56 bn to $702.43 bn",
+      "photo": "https://th-i.thgim.com/public/incoming/z9gtg1/article71878928.ece/alternates/LANDSCAPE_1200/2027-01-01T030310Z_567237854_RC2V80AHE8SO_RTRMADP_3_INDIA-CENBANK-RATES.JPG"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/economy/union-budget-2027-28-higher-tax-deductions-more-jobs-and-affordable-healthcare-what-are-the-key-expectations-11798808247494.html",
+      "when": 1798810848000,
+      "genre": "rules-and-tax",
+      "label": "Tax policy",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Union Budget 2027-28: Higher tax deductions, more jobs and affordable healthcare — what are the key expectations?",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/indiiiiaaaaa_1798809525026_FiGA_1798809528775_ymMu_c8fbcb36-6b84-485b-9ce4-5d2b17777ecd_wm2i.png"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/economy/union-budget-2027-28-higher-tax-deductions-more-jobs-and-affordable-healthcare-what-are-the-key-expectations-11798808247494.html",
+      "when": 1798810848000,
+      "genre": "economy",
+      "label": "Union budget",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Union Budget 2027-28: Higher tax deductions, more jobs and affordable healthcare — what are the key expectations?",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/indiiiiaaaaa_1798809525026_FiGA_1798809528775_ymMu_c8fbcb36-6b84-485b-9ce4-5d2b17777ecd_wm2i.png"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-where-to-invest-experts-favour-capex-defence-industrials-and-select-consumption-stocks-11798805146628.html",
+      "when": 1798809785000,
+      "genre": "markets",
+      "label": "Equity markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Outlook_1798809736513_f1gJ_1798809744705_QnDY_401b54c1-4928-4618-9840-a26b4bbbd416_7Bfg.png"
+    },
+    {
+      "source": "Indian Express",
+      "link": "https://indianexpress.com/article/business/rbi-swap-scheme-draws-billion-in-forex-inflows-fcnrb-deposits-contribute-80-11029733/",
+      "when": 1798809323000,
+      "genre": "economy",
+      "label": "RBI · Currency markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80%",
+      "photo": "https://images.indianexpress.com/2026/12/rbi_ad9401_20261211184640.jpg"
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/indian-rupee-slips-9-paise-against-us-dollar/",
+      "when": 1798806421000,
+      "genre": "economy",
+      "label": "Currency markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Indian rupee slips 9 paise against US dollar",
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2025/03/Rupee-3.jpg"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
+      "when": 1798805775000,
+      "genre": "economy",
+      "label": "International trade",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Petronet_LNG_Force_Majeure_Alert_1798805354176_fzA4_1798805357763_A0UN_66d69517-3817-424e-9199-0c590230ab42_hvUJ.jpg"
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/gst-collections-register-24-growth-in-december-2026/",
+      "when": 1798805664000,
+      "genre": "rules-and-tax",
+      "label": "Goods and services tax",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "GST collections register 24% growth in December 2026",
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/10/GST.webp"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+      "when": 1798804980000,
+      "genre": "rules-and-tax",
+      "label": "Goods and services tax",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+      "photo": "https://th-i.thgim.com/public/incoming/n7tvdi/article71879463.ece/alternates/LANDSCAPE_1200/iStock-2256615351.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/markets/stock-markets-first-trading-day-of-2027/article71879052.ece",
+      "when": 1798804972000,
+      "genre": "markets",
+      "label": "Equity markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+      "photo": "https://th-i.thgim.com/public/hindi/editorial/ylbtec/article71879072.ece/alternates/LANDSCAPE_1200/Stockmarkets.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/markets/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices/article71879983.ece",
+      "when": 1798803636000,
+      "genre": "markets",
+      "label": "Equity markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+      "photo": "https://th-i.thgim.com/public/incoming/lvzj7p/article71116509.ece/alternates/LANDSCAPE_1200/2025-11-07T065921Z_1148292179_RC2USDAMZK08_RTRMADP_3_INDIA-STOCKS-FLOWS.JPG"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+      "when": 1798802079000,
+      "genre": "markets",
+      "label": "Equity markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/New_Year_2027_Indian_Stock_Market_Nifty_50_today_1798799134410_aHd8_1798799134526_nDO8_a137cc03-ca9a-4599-9c9c-6c1d7e072b39_vIPO.png"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Industry/ai-advances-spur-faster-shift-to-quantum-safe-encryption-india-to-drop-p-256-from-jan-1/article71876401.ece",
+      "when": 1798801685000,
+      "genre": "ai-and-tech",
+      "label": "Developments in artificial intelligence",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "AI advances spur faster shift to quantum-safe encryption; India to drop P-256 from Jan 1",
+      "photo": "https://th-i.thgim.com/public/incoming/u66ktn/article71879761.ece/alternates/LANDSCAPE_1200/AI-generated-erG9CH0N33A.3.jpg"
+    },
+    {
+      "source": "Mint",
+      "link": "https://www.livemint.com/companies/news/today-is-your-last-working-day-early-morning-layoff-emails-shock-thousands-at-meta-and-oracle-during-ai-push-11798799802703.html",
+      "when": 1798801326000,
+      "genre": "ai-and-tech",
+      "label": "Meta · Developments in artificial intelligence",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "‘Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push",
+      "photo": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/META-RATINGS-S-P-0_1798800285569_AIdg_1798800301607_X7Ec_b808da48-7b10-433c-bf49-9c80b4b4f324_7eT0.jpeg"
+    },
+    {
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/companies/news/maruti-suzuki-factory-inventory-hits-zero-dealer-stocks-at-one-day-supply-127010100508_1.html",
+      "when": 1798799157000,
+      "genre": "companies",
+      "label": "Maruti Suzuki · Production capacity",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Maruti Suzuki factory inventory hits zero, dealer stocks at one-day supply",
+      "photo": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1270101/full-127010100508.jpg"
+    },
+    {
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/companies/news/adani-bets-2-5-trn-on-nuclear-power-commits-100-bn-to-ai-data-centres-127010100486_1.html",
+      "when": 1798799130000,
+      "genre": "ai-and-tech",
+      "label": "Adani · Computing power for AI",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Adani bets ₹2.5 trn on nuclear power, commits $100 bn to AI data centres",
+      "photo": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1270101/full-127010100486.jpg"
+    },
+    {
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/mahindra-group-ceo-anish-shah-urges-employees-to-aim-higher-and-accelerate-growth-in-2027/articleshow/137221248.cms",
+      "when": 1798797670000,
+      "genre": "companies",
+      "label": "Mahindra · Leadership changes",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Aim higher, accelerate growth in 2027: Mahindra Group CEO Anish Shah to employees",
+      "photo": ""
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/domestic-equity-indices-trade-flat-in-final-hour-of-session/",
+      "when": 1798797229000,
+      "genre": "markets",
+      "label": "Equity markets",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Sensex, Nifty end first trading session of 2027 lower",
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/11/NSE-and-BSE-announce-one-hour-special-trading-session-on-Diwali-2.jpg"
+    },
+    {
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/companies/news/ai-nuclear-power-aircraft-gautam-adani-s-5-big-bets-for-india-in-2027-127010100485_1.html",
+      "when": 1798794270000,
+      "genre": "ai-and-tech",
+      "label": "Adani · Developments in artificial intelligence",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "AI, nuclear power, aircraft: Gautam Adani's 5 big bets for India in 2027",
+      "photo": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1270101/full-127010100485.jpg"
+    },
+    {
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/industry/auto/lcv-hcv/tata-motors-december-2026-commercial-vehicle-sales-rise-18-to-50154-units/articleshow/137220044.cms",
+      "when": 1798794029000,
+      "genre": "companies",
+      "label": "Tata Motors · Sales and deliveries",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Tata Motors' December CV sales rise 18% to 50,154 units",
+      "photo": ""
+    },
+    {
+      "source": "Business Standard",
+      "link": "https://www.business-standard.com/companies/news/aim-higher-accelerate-growth-in-2027-mahindra-group-ceo-to-employees-127010100382_1.html",
+      "when": 1798793788000,
+      "genre": "companies",
+      "label": "Mahindra · Leadership changes",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Aim higher, accelerate growth in 2027: Mahindra Group CEO to employees",
+      "photo": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1270101/full-127010100382.jpg"
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
+      "when": 1798791656000,
+      "genre": "companies",
+      "label": "Air India · Leadership changes",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+      "photo": "https://th-i.thgim.com/public/incoming/g9a7pc/article71879561.ece/alternates/LANDSCAPE_1200/2026-12-24T080213Z_200498195_RC26GOAR79NF_RTRMADP_3_AIR-INDIA-EXPANSION.JPG"
+    },
+    {
+      "source": "Akashvani",
+      "link": "https://newsonair.gov.in/india-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-to-accelerate-decarbonisation-of-most-emission-intensive-industries/",
+      "when": 1798791626000,
+      "genre": "consumer-traps",
+      "label": "Borrowing costs",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "India brings Iron and Steel Sector under Carbon Credit Trading Scheme to accelerate decarbonisation of most emission intensive Industries",
+      "photo": ""
+    },
+    {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+      "when": 1798788827000,
+      "genre": "consumer-traps",
+      "label": "RBI · Customer rights and complaints",
+      "observed": false,
+      "dateOnly": false,
+      "heading": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+      "photo": "https://th-i.thgim.com/public/incoming/zfusli/article71877869.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG"
+    },
     {
       "source": "Mint",
       "link": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
@@ -159,17 +685,6 @@
       "dateOnly": false,
       "heading": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
       "photo": "https://th-i.thgim.com/public/hindi/editorial/u9j6ah/article71879095.ece/alternates/LANDSCAPE_1200/IndianRupee.jpg"
-    },
-    {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/business/markets/stock-markets-first-trading-day-of-2027/article71879052.ece",
-      "when": 1798779340000,
-      "genre": "markets",
-      "label": "Equity markets",
-      "observed": false,
-      "dateOnly": false,
-      "heading": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
-      "photo": "https://th-i.thgim.com/public/hindi/editorial/ylbtec/article71879072.ece/alternates/LANDSCAPE_1200/Stockmarkets.jpg"
     },
     {
       "source": "PIB",
@@ -349,17 +864,6 @@
       "dateOnly": false,
       "heading": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
       "photo": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/company_3_1733465099406_1733465108677.png"
-    },
-    {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
-      "when": 1798748498000,
-      "genre": "consumer-traps",
-      "label": "RBI · Customer rights and complaints",
-      "observed": false,
-      "dateOnly": false,
-      "heading": "New RBI rules from January 1: Key changes for bank customers and borrowers",
-      "photo": "https://th-i.thgim.com/public/incoming/zfusli/article71877869.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG"
     },
     {
       "source": "Mint",
@@ -1344,7 +1848,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "Khadi sales cross ₹32,000 crore in five years: KVIC",
-      "photo": ""
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/12/32-2.png"
     },
     {
       "source": "Akashvani",
@@ -1355,7 +1859,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "BHIM app completes 10 years of transforming India’s digital payments",
-      "photo": ""
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/12/27-3.png"
     },
     {
       "source": "Akashvani",
@@ -1366,7 +1870,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "BHIM app completes 10 years of transforming India’s digital payments",
-      "photo": ""
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/12/27-3.png"
     },
     {
       "source": "Akashvani",
@@ -1377,7 +1881,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "BHIM app completes 10 years of transforming India’s digital payments",
-      "photo": ""
+      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/12/27-3.png"
     },
     {
       "source": "Business Standard",
@@ -1532,6 +2036,15 @@
       "dateOnly": false,
       "heading": "India’s 2027 export growth outlook hinges on FTA delivery",
       "photo": "https://www.livemint.com/lm-img/img/2026/12/29/1600x900/logo/port_trade_year_ender_Bloomberg_1798559249061_CrAn_1798559256075_TWkQ_3478970a-7f3f-45db-b9e6-27cfce93a8e1_Wn4C.JPG"
+    },
+    {
+      "source": "SEBI",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+      "when": 1798569000000,
+      "genre": "rules-and-tax",
+      "label": "SEBI · Regulatory changes",
+      "observed": false,
+      "dateOnly": true
     },
     {
       "source": "Mint",
@@ -1921,7 +2434,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "Govt and RBI are working together to address emerging cyber threats: FM Sitharaman",
-      "photo": "https://newsonair.gov.in/wp-content/uploads/2025/03/cyber.jpg"
+      "photo": ""
     },
     {
       "source": "Akashvani",
@@ -2106,7 +2619,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "US President Trump says he will sign legislation tightening restrictions on exports of advanced American computer chips to China",
-      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/08/TRUMP-IRAN-1-1.png"
+      "photo": ""
     },
     {
       "source": "Indian Express",
@@ -2315,7 +2828,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "US passes legislation to tighten restrictions on China’s access to advanced American AI chips",
-      "photo": "https://newsonair.gov.in/wp-content/uploads/2025/08/US-CHAINA.jpg"
+      "photo": ""
     },
     {
       "source": "Akashvani",
@@ -2522,7 +3035,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "India-EU Free Trade Agreement is robust, fair equitable and balanced: Union Minister Piyush Goyal",
-      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/12/32-1.png"
+      "photo": ""
     },
     {
       "source": "Akashvani",
@@ -2742,7 +3255,7 @@
       "observed": false,
       "dateOnly": false,
       "heading": "PM Modi welcomes conclusion of India-US trade deal negotiations; says pact will create opportunities for farmers, youth and startups",
-      "photo": "https://newsonair.gov.in/wp-content/uploads/2026/12/33-2.png"
+      "photo": ""
     },
     {
       "source": "Akashvani",
